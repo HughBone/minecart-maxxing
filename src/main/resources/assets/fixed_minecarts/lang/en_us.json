@@ -1,0 +1,13 @@
+{
+  "block.fixed_minecarts.diamond_powered_rail": "Diamond Powered Rail",
+  "block.fixed_minecarts.netherite_powered_rail": "Netherite Powered Rail",
+  "block.fixed_minecarts.time_warp_rail": "Time Warp Rail",
+  "item.fixed_minecarts.diamond_powered_rail": "Diamond Powered Rail",
+  "item.fixed_minecarts.netherite_powered_rail": "Netherite Powered Rail",
+  "item.fixed_minecarts.time_warp_rail": "Time Warp Rail",
+  "effect.fixed_minecarts.minecart_morph": "Minecart Transformation",
+  "item.minecraft.potion.effect.minecart": "Potion of Minecart",
+  "item.minecraft.splash_potion.effect.minecart": "Splash Potion of Minecart",
+  "item.minecraft.lingering_potion.effect.minecart": "Lingering Potion of Minecart",
+  "item.minecraft.tipped_arrow.effect.minecart": "Arrow of Minecart"
+}

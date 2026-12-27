@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "fixed_minecarts",
+  "version": "${version}",
+  "name": "Minecart Maxxing",
+  "description": "Fixes Minecraft minecarts: Diamond & Netherite Powered Rails, Time Warp Junction Rails, Mario Kart World WASD parallel track jumping, and the Minecart Potion.",
+  "authors": [
+    "HughBone"
+  ],
+  "contact": {
+    "homepage": "https://github.com/HughBone/minecart-maxxing",
+    "sources": "https://github.com/HughBone/minecart-maxxing",
+    "issues": "https://github.com/HughBone/minecart-maxxing/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/fixed_minecarts/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.clumper.fixedminecarts.FixedMinecartsMod"
+    ],
+    "client": [
+      "dev.clumper.fixedminecarts.client.FixedMinecartsClient"
+    ]
+  },
+  "mixins": [
+    "fixed_minecarts.mixins.json",
+    {
+      "config": "fixed_minecarts.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

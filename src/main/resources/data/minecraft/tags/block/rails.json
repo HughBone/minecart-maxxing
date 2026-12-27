@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "fixed_minecarts:diamond_powered_rail",
+    "fixed_minecarts:netherite_powered_rail",
+    "fixed_minecarts:time_warp_rail"
+  ]
+}

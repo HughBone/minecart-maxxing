@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "fixed_minecarts:item/netherite_powered_rail"
+  }
+}

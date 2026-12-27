@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "D": "fixed_minecarts:diamond_powered_rail"
+  },
+  "pattern": [
+    "DDD",
+    "DND",
+    "DDD"
+  ],
+  "result": {
+    "count": 8,
+    "id": "fixed_minecarts:netherite_powered_rail"
+  }
+}

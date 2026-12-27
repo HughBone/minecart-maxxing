@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "fixed_minecarts:block/time_warp_rail"
+  }
+}
